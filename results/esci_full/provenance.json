@@ -1,0 +1,60 @@
+{
+  "configuration": {
+    "data": "data/processed/esci.json",
+    "output": "results/local/full",
+    "device": "cuda",
+    "threads": 2,
+    "seed": 42,
+    "train_query_cap": 12000,
+    "validation_query_cap": 300,
+    "test_query_cap": 900,
+    "bootstrap": 1000,
+    "rare_max": 2,
+    "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "encoder_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "reranker": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "reranker_revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "max_length": 96,
+    "embedding_batch": 64,
+    "training": {
+      "epochs": 2,
+      "batch_size": 24,
+      "learning_rate": 2e-05,
+      "temperature": 0.05,
+      "mining_depth": 100
+    },
+    "training_sizes": [
+      500,
+      2500,
+      10000
+    ],
+    "fusion_depth": 100,
+    "fusion_constant": 60,
+    "rerank_depth": 30,
+    "hnsw_neighbors": 32,
+    "hnsw_ef_search": 128,
+    "mlflow": true
+  },
+  "data_sha256": "e3ad6aecab2c7d8301c2d5c481e04c460b5c5f9a898315200bb3aa82f3f1fdb3",
+  "catalog_size": 292451,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.16.1",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "ijson": "3.6.0",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.0",
+    "mlflow": "3.18.2"
+  },
+  "accelerator": {
+    "name": "Tesla T4",
+    "cuda": "13.0",
+    "vram_bytes": 15637086208
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "epochs": 2,
+    "batch_size": 24,
+    "learning_rate": 2e-05,
+    "temperature": 0.05,
+    "mining_depth": 100,
+    "seed": 42,
+    "strategy": "hard",
+    "limit": 2500
+  },
+  "training_queries": 2500,
+  "negative_counts": {
+    "retrieved": 2500,
+    "fallback": 0,
+    "judged_irrelevant": 171,
+    "unjudged": 2329
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "mean_loss": 2.6025506996154784
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 1.687034415435791
+    }
+  ]
+}

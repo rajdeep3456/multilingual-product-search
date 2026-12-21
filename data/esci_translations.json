@@ -1,0 +1,182 @@
+[
+  {
+    "id": "esci-1-hi",
+    "source_query": "bluetooth headphones",
+    "query": "ब्लूटूथ हेडफ़ोन",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the Bluetooth connectivity requirement."
+  },
+  {
+    "id": "esci-1-hinglish",
+    "source_query": "bluetooth headphones",
+    "query": "bluetooth wale headfones",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": true,
+    "review_notes": "Preserves the Bluetooth connectivity requirement."
+  },
+  {
+    "id": "esci-2-hi",
+    "source_query": "small keyboard",
+    "query": "छोटा कीबोर्ड",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the smaller form factor."
+  },
+  {
+    "id": "esci-2-hinglish",
+    "source_query": "small keyboard",
+    "query": "chhota sa keyboard",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the smaller form factor."
+  },
+  {
+    "id": "esci-3-hi",
+    "source_query": "large backpack",
+    "query": "बड़ा बैकपैक",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the larger form factor."
+  },
+  {
+    "id": "esci-3-hinglish",
+    "source_query": "large backpack",
+    "query": "bada size ka backpack",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the larger form factor."
+  },
+  {
+    "id": "esci-4-hi",
+    "source_query": "glass kettle electric 1l",
+    "query": "एक लीटर की काँच की इलेक्ट्रिक केतली",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves material, capacity and electric heating."
+  },
+  {
+    "id": "esci-4-hinglish",
+    "source_query": "glass kettle electric 1l",
+    "query": "ek litre ki glass electric ketli",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves material, capacity and electric heating."
+  },
+  {
+    "id": "esci-5-hi",
+    "source_query": "kid rain boots",
+    "query": "बच्चों के बारिश वाले बूट",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves intended users and wet-weather use."
+  },
+  {
+    "id": "esci-5-hinglish",
+    "source_query": "kid rain boots",
+    "query": "bachchon ke liye rain booots",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": true,
+    "review_notes": "Preserves intended users and wet-weather use."
+  },
+  {
+    "id": "esci-6-hi",
+    "source_query": "gaming mouse",
+    "query": "गेमिंग माउस",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves intended gaming use."
+  },
+  {
+    "id": "esci-6-hinglish",
+    "source_query": "gaming mouse",
+    "query": "gaming ke liye mouse",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves intended gaming use."
+  },
+  {
+    "id": "esci-7-hi",
+    "source_query": "usb-c cable",
+    "query": "यूएसबी-सी केबल",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the connector standard."
+  },
+  {
+    "id": "esci-7-hinglish",
+    "source_query": "usb-c cable",
+    "query": "USB-C wali cabel",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": true,
+    "review_notes": "Preserves the connector standard."
+  },
+  {
+    "id": "esci-8-hi",
+    "source_query": "30 oz coffee mug",
+    "query": "30 औंस का कॉफ़ी मग",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves product type and original capacity units."
+  },
+  {
+    "id": "esci-8-hinglish",
+    "source_query": "30 oz coffee mug",
+    "query": "30 oz ka coffee mug",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves product type and original capacity units."
+  },
+  {
+    "id": "esci-9-hi",
+    "source_query": "paper lamp",
+    "query": "कागज़ का लैंप",
+    "language": "hi",
+    "method": "author-written Hindi translation",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the paper material."
+  },
+  {
+    "id": "esci-9-hinglish",
+    "source_query": "paper lamp",
+    "query": "kagaz ka lamp",
+    "language": "hinglish",
+    "method": "author-written romanized Hindi and English rewrite",
+    "review_status": "author_checked",
+    "spelling_variant": false,
+    "review_notes": "Preserves the paper material."
+  }
+]

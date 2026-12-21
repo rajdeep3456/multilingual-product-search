@@ -1,0 +1,12 @@
+.git
+.venv
+.uv-cache
+.uv-python
+.deps
+data/raw
+data/processed
+artifacts
+results/local
+mlruns
+mlartifacts
+**/__pycache__

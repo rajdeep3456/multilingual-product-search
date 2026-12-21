@@ -1,0 +1,48 @@
+{
+  "zero": {
+    "flat": {
+      "embedding_seconds": 513.8297300730001,
+      "index_seconds": 1.070029982999813,
+      "index_bytes": 449204781,
+      "dimension": 384
+    },
+    "hnsw": {
+      "embedding_seconds": 513.8297300730001,
+      "index_seconds": 126.536472473,
+      "index_bytes": 528795270,
+      "dimension": 384
+    }
+  },
+  "random": {
+    "flat": {
+      "embedding_seconds": 520.2999751730003,
+      "index_seconds": 1.1071494780003377,
+      "index_bytes": 449204781,
+      "dimension": 384
+    }
+  },
+  "hard_500": {
+    "flat": {
+      "embedding_seconds": 520.8029458310002,
+      "index_seconds": 1.0229181910003717,
+      "index_bytes": 449204781,
+      "dimension": 384
+    }
+  },
+  "hard_2500": {
+    "flat": {
+      "embedding_seconds": 518.4230780859998,
+      "index_seconds": 0.92596886299998,
+      "index_bytes": 449204781,
+      "dimension": 384
+    }
+  },
+  "hard_10000": {
+    "flat": {
+      "embedding_seconds": 522.9776607840004,
+      "index_seconds": 0.9479386849998264,
+      "index_bytes": 449204781,
+      "dimension": 384
+    }
+  }
+}

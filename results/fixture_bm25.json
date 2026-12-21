@@ -1,0 +1,1092 @@
+{
+  "configuration": {
+    "data": "tests/fixtures/processed.json",
+    "output": "results/local/smoke",
+    "device": "cpu",
+    "threads": 2,
+    "seed": 42,
+    "train_query_cap": 8,
+    "validation_query_cap": 3,
+    "test_query_cap": 12,
+    "bootstrap": 200,
+    "rare_max": 2,
+    "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "reranker": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "max_length": 48,
+    "embedding_batch": 8,
+    "training": {
+      "epochs": 1,
+      "batch_size": 2,
+      "learning_rate": 2e-05,
+      "temperature": 0.05,
+      "mining_depth": 10
+    },
+    "training_sizes": [
+      2,
+      4,
+      8
+    ],
+    "fusion_depth": 30,
+    "fusion_constant": 60,
+    "rerank_depth": 6,
+    "hnsw_neighbors": 32,
+    "hnsw_ef_search": 128,
+    "mlflow": true
+  },
+  "data_sha256": "ba1d50c646aa7149efb8151d47b37e65a9682f9a8a073983cc3b94e5eb5b2977",
+  "scope": "synthetic fixture, BM25 only",
+  "products": 51,
+  "summary": [
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "all",
+      "split": "test",
+      "n": 7,
+      "source_queries": 4,
+      "ndcg@5": 0.3901875920189519,
+      "ndcg@10": 0.3901875920189519,
+      "mrr@10": 0.42857142857142855,
+      "recall@10": 0.35714285714285715,
+      "recall@100": 0.35714285714285715,
+      "precision@10": 0.07142857142857144,
+      "mean_latency_ms": 0.07918573516820158,
+      "p95_latency_ms": 0.09109001257456839,
+      "ndcg@5_ci95": [
+        0.10155303102412898,
+        0.7305454553146264
+      ],
+      "ndcg@10_ci95": [
+        0.10155303102412898,
+        0.7305454553146264
+      ],
+      "mrr@10_ci95": [
+        0.125,
+        0.8
+      ],
+      "recall@10_ci95": [
+        0.0625,
+        0.7
+      ],
+      "recall@100_ci95": [
+        0.0625,
+        0.7
+      ],
+      "precision@10_ci95": [
+        0.0125,
+        0.14
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "code_mixed/no_known_variant",
+      "split": "test",
+      "n": 3,
+      "source_queries": 3,
+      "ndcg@5": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0,
+      "recall@10": 0.0,
+      "recall@100": 0.0,
+      "precision@10": 0.0,
+      "mean_latency_ms": 0.07130001904442906,
+      "p95_latency_ms": 0.08533001528121531,
+      "ndcg@5_ci95": [
+        0.0,
+        0.0
+      ],
+      "ndcg@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall@100_ci95": [
+        0.0,
+        0.0
+      ],
+      "precision@10_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "code_mixed/yes",
+      "split": "test",
+      "n": 4,
+      "source_queries": 4,
+      "ndcg@5": 0.6828282860331658,
+      "ndcg@10": 0.6828282860331658,
+      "mrr@10": 0.75,
+      "recall@10": 0.625,
+      "recall@100": 0.625,
+      "precision@10": 0.125,
+      "mean_latency_ms": 0.08510002226103097,
+      "p95_latency_ms": 0.09119500464294106,
+      "ndcg@5_ci95": [
+        0.20310606204825796,
+        0.9594444479698158
+      ],
+      "ndcg@10_ci95": [
+        0.20310606204825796,
+        0.9594444479698158
+      ],
+      "mrr@10_ci95": [
+        0.25,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.125,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.125,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.025,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "language/hi",
+      "split": "test",
+      "n": 3,
+      "source_queries": 3,
+      "ndcg@5": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0,
+      "recall@10": 0.0,
+      "recall@100": 0.0,
+      "precision@10": 0.0,
+      "mean_latency_ms": 0.07130001904442906,
+      "p95_latency_ms": 0.08533001528121531,
+      "ndcg@5_ci95": [
+        0.0,
+        0.0
+      ],
+      "ndcg@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall@100_ci95": [
+        0.0,
+        0.0
+      ],
+      "precision@10_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "language/hinglish",
+      "split": "test",
+      "n": 4,
+      "source_queries": 4,
+      "ndcg@5": 0.6828282860331658,
+      "ndcg@10": 0.6828282860331658,
+      "mrr@10": 0.75,
+      "recall@10": 0.625,
+      "recall@100": 0.625,
+      "precision@10": 0.125,
+      "mean_latency_ms": 0.08510002226103097,
+      "p95_latency_ms": 0.09119500464294106,
+      "ndcg@5_ci95": [
+        0.20310606204825796,
+        0.9594444479698158
+      ],
+      "ndcg@10_ci95": [
+        0.20310606204825796,
+        0.9594444479698158
+      ],
+      "mrr@10_ci95": [
+        0.25,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.125,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.125,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.025,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "length/long",
+      "split": "test",
+      "n": 5,
+      "source_queries": 4,
+      "ndcg@5": 0.5462626288265326,
+      "ndcg@10": 0.5462626288265326,
+      "mrr@10": 0.6,
+      "recall@10": 0.5,
+      "recall@100": 0.5,
+      "precision@10": 0.1,
+      "mean_latency_ms": 0.083760020788759,
+      "p95_latency_ms": 0.09116000728681684,
+      "ndcg@5_ci95": [
+        0.20310606204825796,
+        0.8804356085844517
+      ],
+      "ndcg@10_ci95": [
+        0.20310606204825796,
+        0.8804356085844517
+      ],
+      "mrr@10_ci95": [
+        0.25,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.125,
+        0.8018750000000004
+      ],
+      "recall@100_ci95": [
+        0.125,
+        0.8018750000000004
+      ],
+      "precision@10_ci95": [
+        0.025,
+        0.1603750000000001
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "length/short",
+      "split": "test",
+      "n": 2,
+      "source_queries": 2,
+      "ndcg@5": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0,
+      "recall@10": 0.0,
+      "recall@100": 0.0,
+      "precision@10": 0.0,
+      "mean_latency_ms": 0.06775002111680806,
+      "p95_latency_ms": 0.08426501590292901,
+      "ndcg@5_ci95": [
+        0.0,
+        0.0
+      ],
+      "ndcg@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall@10_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall@100_ci95": [
+        0.0,
+        0.0
+      ],
+      "precision@10_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "spelling/no_known_variant",
+      "split": "test",
+      "n": 5,
+      "source_queries": 3,
+      "ndcg@5": 0.3569090936011926,
+      "ndcg@10": 0.3569090936011926,
+      "mrr@10": 0.4,
+      "recall@10": 0.3,
+      "recall@100": 0.3,
+      "precision@10": 0.060000000000000005,
+      "mean_latency_ms": 0.07820002501830459,
+      "p95_latency_ms": 0.08978004334494472,
+      "ndcg@5_ci95": [
+        0.0,
+        0.48606060990646566
+      ],
+      "ndcg@10_ci95": [
+        0.0,
+        0.48606060990646566
+      ],
+      "mrr@10_ci95": [
+        0.0,
+        0.5
+      ],
+      "recall@10_ci95": [
+        0.0,
+        0.5
+      ],
+      "recall@100_ci95": [
+        0.0,
+        0.5
+      ],
+      "precision@10_ci95": [
+        0.0,
+        0.10000000000000002
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "spelling/yes",
+      "split": "test",
+      "n": 2,
+      "source_queries": 2,
+      "ndcg@5": 0.4733838380633501,
+      "ndcg@10": 0.4733838380633501,
+      "mrr@10": 0.5,
+      "recall@10": 0.5,
+      "recall@100": 0.5,
+      "precision@10": 0.1,
+      "mean_latency_ms": 0.08165001054294407,
+      "p95_latency_ms": 0.09033499809447676,
+      "ndcg@5_ci95": [
+        0.0,
+        0.9467676761267002
+      ],
+      "ndcg@10_ci95": [
+        0.0,
+        0.9467676761267002
+      ],
+      "mrr@10_ci95": [
+        0.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.0,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.0,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "derived",
+      "slice": "terms/rare",
+      "split": "test",
+      "n": 7,
+      "source_queries": 4,
+      "ndcg@5": 0.3901875920189519,
+      "ndcg@10": 0.3901875920189519,
+      "mrr@10": 0.42857142857142855,
+      "recall@10": 0.35714285714285715,
+      "recall@100": 0.35714285714285715,
+      "precision@10": 0.07142857142857144,
+      "mean_latency_ms": 0.07918573516820158,
+      "p95_latency_ms": 0.09109001257456839,
+      "ndcg@5_ci95": [
+        0.10155303102412898,
+        0.7305454553146264
+      ],
+      "ndcg@10_ci95": [
+        0.10155303102412898,
+        0.7305454553146264
+      ],
+      "mrr@10_ci95": [
+        0.125,
+        0.8
+      ],
+      "recall@10_ci95": [
+        0.0625,
+        0.7
+      ],
+      "recall@100_ci95": [
+        0.0625,
+        0.7
+      ],
+      "precision@10_ci95": [
+        0.0125,
+        0.14
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "all",
+      "split": "test",
+      "n": 6,
+      "source_queries": 6,
+      "ndcg@5": 0.9188888959396315,
+      "ndcg@10": 0.9188888959396315,
+      "mrr@10": 1.0,
+      "recall@10": 0.8333333333333334,
+      "recall@100": 0.8333333333333334,
+      "precision@10": 0.16666666666666669,
+      "mean_latency_ms": 0.07338332943618298,
+      "p95_latency_ms": 0.09094997949432582,
+      "ndcg@5_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.13333333333333333,
+        0.20000000000000004
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "code_mixed/no_known_variant",
+      "split": "test",
+      "n": 6,
+      "source_queries": 6,
+      "ndcg@5": 0.9188888959396315,
+      "ndcg@10": 0.9188888959396315,
+      "mrr@10": 1.0,
+      "recall@10": 0.8333333333333334,
+      "recall@100": 0.8333333333333334,
+      "precision@10": 0.16666666666666669,
+      "mean_latency_ms": 0.07338332943618298,
+      "p95_latency_ms": 0.09094997949432582,
+      "ndcg@5_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.13333333333333333,
+        0.20000000000000004
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "language/en",
+      "split": "test",
+      "n": 4,
+      "source_queries": 4,
+      "ndcg@5": 0.9321969769079564,
+      "ndcg@10": 0.9321969769079564,
+      "mrr@10": 1.0,
+      "recall@10": 0.875,
+      "recall@100": 0.875,
+      "precision@10": 0.17500000000000002,
+      "mean_latency_ms": 0.07832499977666885,
+      "p95_latency_ms": 0.09252997406292707,
+      "ndcg@5_ci95": [
+        0.8523484910980067,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.8523484910980067,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.625,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.625,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.125,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "language/es",
+      "split": "test",
+      "n": 1,
+      "source_queries": 1,
+      "ndcg@5": 0.8124242481930318,
+      "ndcg@10": 0.8124242481930318,
+      "mrr@10": 1.0,
+      "recall@10": 0.5,
+      "recall@100": 0.5,
+      "precision@10": 0.1,
+      "mean_latency_ms": 0.06779999239370227,
+      "p95_latency_ms": 0.06779999239370227,
+      "ndcg@5_ci95": [
+        0.8124242481930318,
+        0.8124242481930318
+      ],
+      "ndcg@10_ci95": [
+        0.8124242481930318,
+        0.8124242481930318
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.5,
+        0.5
+      ],
+      "recall@100_ci95": [
+        0.5,
+        0.5
+      ],
+      "precision@10_ci95": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "language/ja",
+      "split": "test",
+      "n": 1,
+      "source_queries": 1,
+      "ndcg@5": 0.9721212198129313,
+      "ndcg@10": 0.9721212198129313,
+      "mrr@10": 1.0,
+      "recall@10": 1.0,
+      "recall@100": 1.0,
+      "precision@10": 0.2,
+      "mean_latency_ms": 0.0591999851167202,
+      "p95_latency_ms": 0.0591999851167202,
+      "ndcg@5_ci95": [
+        0.9721212198129313,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.9721212198129313,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@100_ci95": [
+        1.0,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "length/long",
+      "split": "test",
+      "n": 2,
+      "source_queries": 2,
+      "ndcg@5": 0.9721212198129313,
+      "ndcg@10": 0.9721212198129313,
+      "mrr@10": 1.0,
+      "recall@10": 1.0,
+      "recall@100": 1.0,
+      "precision@10": 0.2,
+      "mean_latency_ms": 0.07704997551627457,
+      "p95_latency_ms": 0.0931149668758735,
+      "ndcg@5_ci95": [
+        0.9721212198129313,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.9721212198129313,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@100_ci95": [
+        1.0,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "length/short",
+      "split": "test",
+      "n": 4,
+      "source_queries": 4,
+      "ndcg@5": 0.8922727340029816,
+      "ndcg@10": 0.8922727340029816,
+      "mrr@10": 1.0,
+      "recall@10": 0.75,
+      "recall@100": 0.75,
+      "precision@10": 0.15000000000000002,
+      "mean_latency_ms": 0.07155000639613718,
+      "p95_latency_ms": 0.07817002187948674,
+      "ndcg@5_ci95": [
+        0.8124242481930318,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.8124242481930318,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.5,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.5,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "spelling/no_known_variant",
+      "split": "test",
+      "n": 6,
+      "source_queries": 6,
+      "ndcg@5": 0.9188888959396315,
+      "ndcg@10": 0.9188888959396315,
+      "mrr@10": 1.0,
+      "recall@10": 0.8333333333333334,
+      "recall@100": 0.8333333333333334,
+      "precision@10": 0.16666666666666669,
+      "mean_latency_ms": 0.07338332943618298,
+      "p95_latency_ms": 0.09094997949432582,
+      "ndcg@5_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.13333333333333333,
+        0.20000000000000004
+      ]
+    },
+    {
+      "method": "bm25",
+      "origin": "original",
+      "slice": "terms/rare",
+      "split": "test",
+      "n": 6,
+      "source_queries": 6,
+      "ndcg@5": 0.9188888959396315,
+      "ndcg@10": 0.9188888959396315,
+      "mrr@10": 1.0,
+      "recall@10": 0.8333333333333334,
+      "recall@100": 0.8333333333333334,
+      "precision@10": 0.16666666666666669,
+      "mean_latency_ms": 0.07338332943618298,
+      "p95_latency_ms": 0.09094997949432582,
+      "ndcg@5_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "ndcg@10_ci95": [
+        0.8656565720663316,
+        0.9721212198129313
+      ],
+      "mrr@10_ci95": [
+        1.0,
+        1.0
+      ],
+      "recall@10_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "recall@100_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "precision@10_ci95": [
+        0.13333333333333333,
+        0.20000000000000004
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "method": "bm25",
+      "id": "q13",
+      "source_id": "q13",
+      "origin": "original",
+      "language": "en",
+      "split": "test",
+      "query": "glass food storage container",
+      "latency_ms": 0.09489996591582894,
+      "retrieved": [
+        "us:p130",
+        "us:p132",
+        "us:p131"
+      ],
+      "metrics": {
+        "ndcg@5": 0.9721212198129313,
+        "ndcg@10": 0.9721212198129313,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "recall@100": 1.0,
+        "precision@10": 0.2
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "q12",
+      "source_id": "q12",
+      "origin": "original",
+      "language": "en",
+      "split": "test",
+      "query": "wireless keyboard",
+      "latency_ms": 0.07290003122761846,
+      "retrieved": [
+        "us:p120",
+        "us:p122",
+        "us:p121",
+        "us:p000",
+        "us:p050"
+      ],
+      "metrics": {
+        "ndcg@5": 0.9721212198129313,
+        "ndcg@10": 0.9721212198129313,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "recall@100": 1.0,
+        "precision@10": 0.2
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "q16",
+      "source_id": "q16",
+      "origin": "original",
+      "language": "en",
+      "split": "test",
+      "query": "waterproof hiking boots",
+      "latency_ms": 0.07910002022981644,
+      "retrieved": [
+        "us:p160",
+        "us:p162",
+        "us:p161",
+        "us:p110"
+      ],
+      "metrics": {
+        "ndcg@5": 0.9721212198129313,
+        "ndcg@10": 0.9721212198129313,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "recall@100": 1.0,
+        "precision@10": 0.2
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "q11",
+      "source_id": "q11",
+      "origin": "original",
+      "language": "en",
+      "split": "test",
+      "query": "red hiking backpack",
+      "latency_ms": 0.06639998173341155,
+      "retrieved": [
+        "us:p110",
+        "us:p112",
+        "us:p160"
+      ],
+      "metrics": {
+        "ndcg@5": 0.8124242481930318,
+        "ndcg@10": 0.8124242481930318,
+        "mrr@10": 1.0,
+        "recall@10": 0.5,
+        "recall@100": 0.5,
+        "precision@10": 0.1
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "q14",
+      "source_id": "q14",
+      "origin": "original",
+      "language": "es",
+      "split": "test",
+      "query": "auriculares bluetooth",
+      "latency_ms": 0.06779999239370227,
+      "retrieved": [
+        "es:p140",
+        "es:p142",
+        "us:p121"
+      ],
+      "metrics": {
+        "ndcg@5": 0.8124242481930318,
+        "ndcg@10": 0.8124242481930318,
+        "mrr@10": 1.0,
+        "recall@10": 0.5,
+        "recall@100": 0.5,
+        "precision@10": 0.1
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "q15",
+      "source_id": "q15",
+      "origin": "original",
+      "language": "ja",
+      "split": "test",
+      "query": "電気ケトル",
+      "latency_ms": 0.0591999851167202,
+      "retrieved": [
+        "jp:p150",
+        "jp:p152",
+        "jp:p151",
+        "jp:p080",
+        "jp:p081",
+        "jp:p082"
+      ],
+      "metrics": {
+        "ndcg@5": 0.9721212198129313,
+        "ndcg@10": 0.9721212198129313,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "recall@100": 1.0,
+        "precision@10": 0.2
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v0",
+      "source_id": "q11",
+      "origin": "derived",
+      "language": "hi",
+      "split": "test",
+      "query": "लाल हाइकिंग बैकपैक",
+      "latency_ms": 0.08610001532360911,
+      "retrieved": [],
+      "metrics": {
+        "ndcg@5": 0.0,
+        "ndcg@10": 0.0,
+        "mrr@10": 0.0,
+        "recall@10": 0.0,
+        "recall@100": 0.0,
+        "precision@10": 0.0
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v1",
+      "source_id": "q11",
+      "origin": "derived",
+      "language": "hinglish",
+      "split": "test",
+      "query": "hiking ke liye laal backpack",
+      "latency_ms": 0.08650001836940646,
+      "retrieved": [
+        "us:p110",
+        "us:p112",
+        "us:p160"
+      ],
+      "metrics": {
+        "ndcg@5": 0.8124242481930318,
+        "ndcg@10": 0.8124242481930318,
+        "mrr@10": 1.0,
+        "recall@10": 0.5,
+        "recall@100": 0.5,
+        "precision@10": 0.1
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v2",
+      "source_id": "q12",
+      "origin": "derived",
+      "language": "hi",
+      "split": "test",
+      "query": "वायरलेस कीबोर्ड",
+      "latency_ms": 0.049400026910007,
+      "retrieved": [],
+      "metrics": {
+        "ndcg@5": 0.0,
+        "ndcg@10": 0.0,
+        "mrr@10": 0.0,
+        "recall@10": 0.0,
+        "recall@100": 0.0,
+        "precision@10": 0.0
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v3",
+      "source_id": "q12",
+      "origin": "derived",
+      "language": "hinglish",
+      "split": "test",
+      "query": "bina taar ka wireles keybord",
+      "latency_ms": 0.07200002437457442,
+      "retrieved": [],
+      "metrics": {
+        "ndcg@5": 0.0,
+        "ndcg@10": 0.0,
+        "mrr@10": 0.0,
+        "recall@10": 0.0,
+        "recall@100": 0.0,
+        "precision@10": 0.0
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v4",
+      "source_id": "q13",
+      "origin": "derived",
+      "language": "hi",
+      "split": "test",
+      "query": "काँच का खाना रखने का डिब्बा",
+      "latency_ms": 0.07840001489967108,
+      "retrieved": [],
+      "metrics": {
+        "ndcg@5": 0.0,
+        "ndcg@10": 0.0,
+        "mrr@10": 0.0,
+        "recall@10": 0.0,
+        "recall@100": 0.0,
+        "precision@10": 0.0
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v5",
+      "source_id": "q13",
+      "origin": "derived",
+      "language": "hinglish",
+      "split": "test",
+      "query": "khana rakhne ka glass container",
+      "latency_ms": 0.09060004958882928,
+      "retrieved": [
+        "us:p130",
+        "us:p132",
+        "us:p131"
+      ],
+      "metrics": {
+        "ndcg@5": 0.9721212198129313,
+        "ndcg@10": 0.9721212198129313,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "recall@100": 1.0,
+        "precision@10": 0.2
+      }
+    },
+    {
+      "method": "bm25",
+      "id": "v6",
+      "source_id": "q16",
+      "origin": "derived",
+      "language": "hinglish",
+      "split": "test",
+      "query": "paani se bachne wale hicking boots",
+      "latency_ms": 0.09129999671131372,
+      "retrieved": [
+        "us:p160",
+        "us:p161"
+      ],
+      "metrics": {
+        "ndcg@5": 0.9467676761267002,
+        "ndcg@10": 0.9467676761267002,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "recall@100": 1.0,
+        "precision@10": 0.2
+      }
+    }
+  ],
+  "contrasts": []
+}

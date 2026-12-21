@@ -1,0 +1,50 @@
+{
+  "configuration": {
+    "data": "data/processed/esci.json",
+    "output": "results/local/esci_pilot",
+    "device": "cpu",
+    "threads": 2,
+    "seed": 42,
+    "train_query_cap": 16,
+    "validation_query_cap": 6,
+    "test_query_cap": 24,
+    "bootstrap": 300,
+    "rare_max": 2,
+    "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "encoder_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "reranker": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "reranker_revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "max_length": 48,
+    "embedding_batch": 16,
+    "training": {
+      "epochs": 1,
+      "batch_size": 2,
+      "learning_rate": 2e-05,
+      "temperature": 0.05,
+      "mining_depth": 20
+    },
+    "training_sizes": [
+      4,
+      8,
+      16
+    ],
+    "fusion_depth": 100,
+    "fusion_constant": 60,
+    "rerank_depth": 8,
+    "hnsw_neighbors": 32,
+    "hnsw_ef_search": 128,
+    "mlflow": true
+  },
+  "data_sha256": "1a3fd5ff2bff7c1aff4863e3326e4d15c5d636a9e0bafb1c6ab826de762fc200",
+  "catalog_size": 1246,
+  "python": "3.11.15 (main, Jul 23 2026, 14:42:43) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "packages": {
+    "torch": "2.16.0+cpu",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.12.0",
+    "scikit-learn": "1.9.1"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "conflicting_pairs": 0,
+  "products": 883716,
+  "missing_descriptions": 437027,
+  "seed": 42,
+  "requested_source_revision": "main",
+  "source_sha256": {
+    "shopping_queries_dataset_examples.parquet": "4a735b693b4a424a6fc67f5be6e4c811495c488bbf66d02a602d308b2744263a",
+    "shopping_queries_dataset_products.parquet": "25124442d064d64b26f74082d6fa09438d679efc0c183cf28d19064a2b65a265"
+  },
+  "translations": {
+    "included": 18
+  },
+  "languages": {
+    "es": 8049,
+    "ja": 10409,
+    "en": 29842,
+    "hi": 9,
+    "hinglish": 9
+  },
+  "splits": {
+    "train": 33803,
+    "test": 7270,
+    "validation": 7245
+  },
+  "labels": {
+    "I": 187426,
+    "E": 489499,
+    "S": 383504,
+    "C": 57582
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "extends": "configs/full.json",
+  "output": "results/local/esci_pilot",
+  "train_query_cap": 16,
+  "validation_query_cap": 6,
+  "test_query_cap": 24,
+  "bootstrap": 300,
+  "embedding_batch": 16,
+  "max_length": 48,
+  "training": {
+    "epochs": 1,
+    "batch_size": 2,
+    "mining_depth": 20
+  },
+  "training_sizes": [
+    4,
+    8,
+    16
+  ],
+  "rerank_depth": 8
+}

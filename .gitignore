@@ -1,0 +1,12 @@
+.venv/
+.deps/
+.uv-cache/
+.uv-python/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/processed/
+artifacts/
+mlruns/
+mlartifacts/
+results/local/

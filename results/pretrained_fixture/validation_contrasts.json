@@ -1,0 +1,322 @@
+[
+  {
+    "before": "bm25",
+    "after": "zero_shot",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": -0.009292926729022896,
+    "ndcg@10": 0.02148225818084304,
+    "mrr@10": 0.0,
+    "recall@10": 0.16666666666666666,
+    "recall@100": 0.16666666666666666,
+    "precision@10": 0.03333333333333333,
+    "mean_latency_ms": 74.44003333027165,
+    "p95_latency_ms": 81.8854600074701,
+    "ndcg@5_ci95": [
+      -0.027878780187068686,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      -0.027878780187068686,
+      0.0923255547295978
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.5
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.5
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.10000000000000002
+    ]
+  },
+  {
+    "before": "tfidf",
+    "after": "zero_shot",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": -0.009292926729022896,
+    "ndcg@10": 0.02148225818084304,
+    "mrr@10": 0.0,
+    "recall@10": 0.16666666666666666,
+    "recall@100": 0.16666666666666666,
+    "precision@10": 0.03333333333333333,
+    "mean_latency_ms": 71.31146668689325,
+    "p95_latency_ms": 78.77478004083969,
+    "ndcg@5_ci95": [
+      -0.027878780187068686,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      -0.027878780187068686,
+      0.0923255547295978
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.5
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.5
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.10000000000000002
+    ]
+  },
+  {
+    "before": "dense_random",
+    "after": "dense_hard",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": 0.0,
+    "ndcg@10": -0.001536804533890897,
+    "mrr@10": 0.0,
+    "recall@10": 0.0,
+    "recall@100": 0.0,
+    "precision@10": 0.0,
+    "mean_latency_ms": -5.662033353776981,
+    "p95_latency_ms": -3.320400003576651,
+    "ndcg@5_ci95": [
+      0.0,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      -0.0046104136016726915,
+      0.0
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.0
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "before": "zero_shot",
+    "after": "dense_hard",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": 0.0,
+    "ndcg@10": 0.0012738675396602634,
+    "mrr@10": 0.0,
+    "recall@10": 0.0,
+    "recall@100": 0.0,
+    "precision@10": 0.0,
+    "mean_latency_ms": 0.09273332155620058,
+    "p95_latency_ms": 11.389680026331915,
+    "ndcg@5_ci95": [
+      0.0,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      0.0,
+      0.0038216026189807906
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.0
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "before": "dense_hard",
+    "after": "hybrid",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": 0.009292926729022896,
+    "ndcg@10": 0.009292926729022896,
+    "mrr@10": 0.0,
+    "recall@10": 0.0,
+    "recall@100": 0.0,
+    "precision@10": 0.0,
+    "mean_latency_ms": -2.845466680203875,
+    "p95_latency_ms": 2.168449998134747,
+    "ndcg@5_ci95": [
+      0.0,
+      0.027878780187068686
+    ],
+    "ndcg@10_ci95": [
+      0.0,
+      0.027878780187068686
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.0
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "before": "hybrid",
+    "after": "rerank",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": -0.07478114969529877,
+    "ndcg@10": -0.0621399921285446,
+    "mrr@10": 0.0,
+    "recall@10": 0.0,
+    "recall@100": 0.0,
+    "precision@10": 0.0,
+    "mean_latency_ms": 262.32739999735105,
+    "p95_latency_ms": 281.2789600167889,
+    "ndcg@5_ci95": [
+      -0.15717173511906213,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      -0.15717173511906213,
+      0.0
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.0
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "before": "zero_shot",
+    "after": "zero_hnsw",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": 0.0,
+    "ndcg@10": 0.0,
+    "mrr@10": 0.0,
+    "recall@10": 0.0,
+    "recall@100": 0.0,
+    "precision@10": 0.0,
+    "mean_latency_ms": -5.883833354649444,
+    "p95_latency_ms": 12.00763001106679,
+    "ndcg@5_ci95": [
+      0.0,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.0
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "before": "dense_hard_2",
+    "after": "dense_hard",
+    "origin": "original",
+    "split": "validation",
+    "n": 3,
+    "source_queries": 3,
+    "ndcg@5": 0.0,
+    "ndcg@10": 0.0,
+    "mrr@10": 0.0,
+    "recall@10": 0.0,
+    "recall@100": 0.0,
+    "precision@10": 0.0,
+    "mean_latency_ms": -5.639966654901703,
+    "p95_latency_ms": -1.8957399704959246,
+    "ndcg@5_ci95": [
+      0.0,
+      0.0
+    ],
+    "ndcg@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "mrr@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@10_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall@100_ci95": [
+      0.0,
+      0.0
+    ],
+    "precision@10_ci95": [
+      0.0,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,734 @@
+{
+  "products": [
+    {
+      "id": "us:p000",
+      "locale": "us",
+      "title": "Black wireless computer mouse",
+      "description": "",
+      "text": "Black wireless computer mouse"
+    },
+    {
+      "id": "us:p001",
+      "locale": "us",
+      "title": "USB wired optical mouse",
+      "description": "",
+      "text": "USB wired optical mouse"
+    },
+    {
+      "id": "us:p002",
+      "locale": "us",
+      "title": "Mouse pad",
+      "description": "",
+      "text": "Mouse pad"
+    },
+    {
+      "id": "us:p010",
+      "locale": "us",
+      "title": "Lightweight running shoes",
+      "description": "",
+      "text": "Lightweight running shoes"
+    },
+    {
+      "id": "us:p011",
+      "locale": "us",
+      "title": "Trail running sneakers",
+      "description": "",
+      "text": "Trail running sneakers"
+    },
+    {
+      "id": "us:p012",
+      "locale": "us",
+      "title": "Running socks",
+      "description": "",
+      "text": "Running socks"
+    },
+    {
+      "id": "us:p020",
+      "locale": "us",
+      "title": "Insulated stainless steel drinking bottle",
+      "description": "",
+      "text": "Insulated stainless steel drinking bottle"
+    },
+    {
+      "id": "us:p021",
+      "locale": "us",
+      "title": "Plastic sports water bottle",
+      "description": "",
+      "text": "Plastic sports water bottle"
+    },
+    {
+      "id": "us:p022",
+      "locale": "us",
+      "title": "Bottle cleaning brush",
+      "description": "",
+      "text": "Bottle cleaning brush"
+    },
+    {
+      "id": "us:p030",
+      "locale": "us",
+      "title": "Adjustable aluminum laptop stand",
+      "description": "",
+      "text": "Adjustable aluminum laptop stand"
+    },
+    {
+      "id": "us:p031",
+      "locale": "us",
+      "title": "Foldable notebook riser",
+      "description": "",
+      "text": "Foldable notebook riser"
+    },
+    {
+      "id": "us:p032",
+      "locale": "us",
+      "title": "USB laptop charger",
+      "description": "",
+      "text": "USB laptop charger"
+    },
+    {
+      "id": "us:p040",
+      "locale": "us",
+      "title": "White ceramic coffee mug",
+      "description": "",
+      "text": "White ceramic coffee mug"
+    },
+    {
+      "id": "us:p041",
+      "locale": "us",
+      "title": "Blue stoneware tea cup",
+      "description": "",
+      "text": "Blue stoneware tea cup"
+    },
+    {
+      "id": "us:p042",
+      "locale": "us",
+      "title": "Mug warmer",
+      "description": "",
+      "text": "Mug warmer"
+    },
+    {
+      "id": "us:p050",
+      "locale": "us",
+      "title": "Wireless noise cancelling headphones",
+      "description": "",
+      "text": "Wireless noise cancelling headphones"
+    },
+    {
+      "id": "us:p051",
+      "locale": "us",
+      "title": "Wired over-ear headphones",
+      "description": "",
+      "text": "Wired over-ear headphones"
+    },
+    {
+      "id": "us:p052",
+      "locale": "us",
+      "title": "Headphone travel case",
+      "description": "",
+      "text": "Headphone travel case"
+    },
+    {
+      "id": "us:p060",
+      "locale": "us",
+      "title": "Dimmable LED desk lamp",
+      "description": "",
+      "text": "Dimmable LED desk lamp"
+    },
+    {
+      "id": "us:p061",
+      "locale": "us",
+      "title": "Adjustable bedside lamp",
+      "description": "",
+      "text": "Adjustable bedside lamp"
+    },
+    {
+      "id": "us:p062",
+      "locale": "us",
+      "title": "LED replacement bulb",
+      "description": "",
+      "text": "LED replacement bulb"
+    },
+    {
+      "id": "es:p070",
+      "locale": "es",
+      "title": "Botas ligeras de senderismo",
+      "description": "",
+      "text": "Botas ligeras de senderismo"
+    },
+    {
+      "id": "es:p071",
+      "locale": "es",
+      "title": "Zapatos de trekking",
+      "description": "",
+      "text": "Zapatos de trekking"
+    },
+    {
+      "id": "es:p072",
+      "locale": "es",
+      "title": "Calcetines de montaña",
+      "description": "",
+      "text": "Calcetines de montaña"
+    },
+    {
+      "id": "jp:p080",
+      "locale": "jp",
+      "title": "充電式単三電池",
+      "description": "",
+      "text": "充電式単三電池"
+    },
+    {
+      "id": "jp:p081",
+      "locale": "jp",
+      "title": "充電式単四電池",
+      "description": "",
+      "text": "充電式単四電池"
+    },
+    {
+      "id": "jp:p082",
+      "locale": "jp",
+      "title": "急速電池充電器",
+      "description": "",
+      "text": "急速電池充電器"
+    },
+    {
+      "id": "us:p090",
+      "locale": "us",
+      "title": "Braided USB C charging cable",
+      "description": "",
+      "text": "Braided USB C charging cable"
+    },
+    {
+      "id": "us:p091",
+      "locale": "us",
+      "title": "USB C data cable",
+      "description": "",
+      "text": "USB C data cable"
+    },
+    {
+      "id": "us:p092",
+      "locale": "us",
+      "title": "USB C wall adapter",
+      "description": "",
+      "text": "USB C wall adapter"
+    },
+    {
+      "id": "es:p100",
+      "locale": "es",
+      "title": "Botella térmica de acero",
+      "description": "",
+      "text": "Botella térmica de acero"
+    },
+    {
+      "id": "es:p101",
+      "locale": "es",
+      "title": "Termo compacto",
+      "description": "",
+      "text": "Termo compacto"
+    },
+    {
+      "id": "es:p102",
+      "locale": "es",
+      "title": "Funda para botella",
+      "description": "",
+      "text": "Funda para botella"
+    },
+    {
+      "id": "us:p110",
+      "locale": "us",
+      "title": "Red hiking backpack with rain cover",
+      "description": "",
+      "text": "Red hiking backpack with rain cover"
+    },
+    {
+      "id": "us:p111",
+      "locale": "us",
+      "title": "Crimson trekking daypack",
+      "description": "",
+      "text": "Crimson trekking daypack"
+    },
+    {
+      "id": "us:p112",
+      "locale": "us",
+      "title": "Backpack rain cover",
+      "description": "",
+      "text": "Backpack rain cover"
+    },
+    {
+      "id": "us:p120",
+      "locale": "us",
+      "title": "Compact wireless keyboard",
+      "description": "",
+      "text": "Compact wireless keyboard"
+    },
+    {
+      "id": "us:p121",
+      "locale": "us",
+      "title": "Bluetooth rechargeable keyboard",
+      "description": "",
+      "text": "Bluetooth rechargeable keyboard"
+    },
+    {
+      "id": "us:p122",
+      "locale": "us",
+      "title": "Wireless keyboard case",
+      "description": "",
+      "text": "Wireless keyboard case"
+    },
+    {
+      "id": "us:p130",
+      "locale": "us",
+      "title": "Glass food storage container with lid",
+      "description": "",
+      "text": "Glass food storage container with lid"
+    },
+    {
+      "id": "us:p131",
+      "locale": "us",
+      "title": "Glass meal prep box",
+      "description": "",
+      "text": "Glass meal prep box"
+    },
+    {
+      "id": "us:p132",
+      "locale": "us",
+      "title": "Replacement container lid",
+      "description": "",
+      "text": "Replacement container lid"
+    },
+    {
+      "id": "es:p140",
+      "locale": "es",
+      "title": "Auriculares inalámbricos bluetooth",
+      "description": "",
+      "text": "Auriculares inalámbricos bluetooth"
+    },
+    {
+      "id": "es:p141",
+      "locale": "es",
+      "title": "Cascos inalámbricos",
+      "description": "",
+      "text": "Cascos inalámbricos"
+    },
+    {
+      "id": "es:p142",
+      "locale": "es",
+      "title": "Estuche de auriculares",
+      "description": "",
+      "text": "Estuche de auriculares"
+    },
+    {
+      "id": "jp:p150",
+      "locale": "jp",
+      "title": "電気ケトル 1リットル",
+      "description": "",
+      "text": "電気ケトル 1リットル"
+    },
+    {
+      "id": "jp:p151",
+      "locale": "jp",
+      "title": "電気ポット",
+      "description": "",
+      "text": "電気ポット"
+    },
+    {
+      "id": "jp:p152",
+      "locale": "jp",
+      "title": "電気ケトル用フィルター",
+      "description": "",
+      "text": "電気ケトル用フィルター"
+    },
+    {
+      "id": "us:p160",
+      "locale": "us",
+      "title": "Waterproof hiking boots",
+      "description": "",
+      "text": "Waterproof hiking boots"
+    },
+    {
+      "id": "us:p161",
+      "locale": "us",
+      "title": "Water-resistant trail boots",
+      "description": "",
+      "text": "Water-resistant trail boots"
+    },
+    {
+      "id": "us:p162",
+      "locale": "us",
+      "title": "Waterproof boot spray",
+      "description": "",
+      "text": "Waterproof boot spray"
+    }
+  ],
+  "queries": [
+    {
+      "id": "q0",
+      "query": "wireless mouse",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p000": "E",
+        "us:p001": "S",
+        "us:p002": "C",
+        "us:p010": "I"
+      }
+    },
+    {
+      "id": "q1",
+      "query": "running shoes",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p010": "E",
+        "us:p011": "S",
+        "us:p012": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q2",
+      "query": "stainless steel water bottle",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p020": "E",
+        "us:p021": "S",
+        "us:p022": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q3",
+      "query": "laptop stand",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p030": "E",
+        "us:p031": "S",
+        "us:p032": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q4",
+      "query": "ceramic mug",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p040": "E",
+        "us:p041": "S",
+        "us:p042": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q5",
+      "query": "noise cancelling headphones",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p050": "E",
+        "us:p051": "S",
+        "us:p052": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q6",
+      "query": "desk lamp",
+      "language": "en",
+      "locale": "us",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "us:p060": "E",
+        "us:p061": "S",
+        "us:p062": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q7",
+      "query": "zapatillas de senderismo",
+      "language": "es",
+      "locale": "es",
+      "split": "train",
+      "origin": "original",
+      "qrels": {
+        "es:p070": "E",
+        "es:p071": "S",
+        "es:p072": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q8",
+      "query": "充電式電池",
+      "language": "ja",
+      "locale": "jp",
+      "split": "validation",
+      "origin": "original",
+      "qrels": {
+        "jp:p080": "E",
+        "jp:p081": "S",
+        "jp:p082": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q9",
+      "query": "usb c cable",
+      "language": "en",
+      "locale": "us",
+      "split": "validation",
+      "origin": "original",
+      "qrels": {
+        "us:p090": "E",
+        "us:p091": "S",
+        "us:p092": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q10",
+      "query": "botella térmica",
+      "language": "es",
+      "locale": "es",
+      "split": "validation",
+      "origin": "original",
+      "qrels": {
+        "es:p100": "E",
+        "es:p101": "S",
+        "es:p102": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q11",
+      "query": "red hiking backpack",
+      "language": "en",
+      "locale": "us",
+      "split": "test",
+      "origin": "original",
+      "qrels": {
+        "us:p110": "E",
+        "us:p111": "S",
+        "us:p112": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q12",
+      "query": "wireless keyboard",
+      "language": "en",
+      "locale": "us",
+      "split": "test",
+      "origin": "original",
+      "qrels": {
+        "us:p120": "E",
+        "us:p121": "S",
+        "us:p122": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q13",
+      "query": "glass food storage container",
+      "language": "en",
+      "locale": "us",
+      "split": "test",
+      "origin": "original",
+      "qrels": {
+        "us:p130": "E",
+        "us:p131": "S",
+        "us:p132": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q14",
+      "query": "auriculares bluetooth",
+      "language": "es",
+      "locale": "es",
+      "split": "test",
+      "origin": "original",
+      "qrels": {
+        "es:p140": "E",
+        "es:p141": "S",
+        "es:p142": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q15",
+      "query": "電気ケトル",
+      "language": "ja",
+      "locale": "jp",
+      "split": "test",
+      "origin": "original",
+      "qrels": {
+        "jp:p150": "E",
+        "jp:p151": "S",
+        "jp:p152": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "q16",
+      "query": "waterproof hiking boots",
+      "language": "en",
+      "locale": "us",
+      "split": "test",
+      "origin": "original",
+      "qrels": {
+        "us:p160": "E",
+        "us:p161": "S",
+        "us:p162": "C",
+        "us:p000": "I"
+      }
+    },
+    {
+      "id": "v0",
+      "query": "लाल हाइकिंग बैकपैक",
+      "language": "hi",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p110": "E",
+        "us:p111": "S",
+        "us:p112": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": false,
+      "source_id": "q11",
+      "source_query": "red hiking backpack",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    },
+    {
+      "id": "v1",
+      "query": "hiking ke liye laal backpack",
+      "language": "hinglish",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p110": "E",
+        "us:p111": "S",
+        "us:p112": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": false,
+      "source_id": "q11",
+      "source_query": "red hiking backpack",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    },
+    {
+      "id": "v2",
+      "query": "वायरलेस कीबोर्ड",
+      "language": "hi",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p120": "E",
+        "us:p121": "S",
+        "us:p122": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": false,
+      "source_id": "q12",
+      "source_query": "wireless keyboard",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    },
+    {
+      "id": "v3",
+      "query": "bina taar ka wireles keybord",
+      "language": "hinglish",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p120": "E",
+        "us:p121": "S",
+        "us:p122": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": true,
+      "source_id": "q12",
+      "source_query": "wireless keyboard",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    },
+    {
+      "id": "v4",
+      "query": "काँच का खाना रखने का डिब्बा",
+      "language": "hi",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p130": "E",
+        "us:p131": "S",
+        "us:p132": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": false,
+      "source_id": "q13",
+      "source_query": "glass food storage container",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    },
+    {
+      "id": "v5",
+      "query": "khana rakhne ka glass container",
+      "language": "hinglish",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p130": "E",
+        "us:p131": "S",
+        "us:p132": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": false,
+      "source_id": "q13",
+      "source_query": "glass food storage container",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    },
+    {
+      "id": "v6",
+      "query": "paani se bachne wale hicking boots",
+      "language": "hinglish",
+      "locale": "us",
+      "split": "test",
+      "origin": "derived",
+      "qrels": {
+        "us:p160": "E",
+        "us:p161": "S",
+        "us:p162": "C",
+        "us:p000": "I"
+      },
+      "spelling_variant": true,
+      "source_id": "q16",
+      "source_query": "waterproof hiking boots",
+      "method": "author-written translation or code-mixed rewrite",
+      "review_status": "author_checked"
+    }
+  ]
+}
